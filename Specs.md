@@ -28,6 +28,12 @@ Arvostelun kannalta "jos jää aikaa".
 |5|	Back upin luonti ja tallennusdialogi|
 |6|	Kielenvaihto|
 
+# Mockup hahmotelma
+
+[Työntekijänäkymä](http://student.labranet.jamk.fi/~H8244/jako/Koodi/Csharp/Scheduler_workerview.PNG)
+
+[Ajanvarausnäkymä](http://student.labranet.jamk.fi/~H8244/jako/Koodi/Csharp/Scheduler_varaukset.PNG)
+
 # Teknologiat
 Ohjelmiston ulkoasu suunnitellaan WPF:ää käyttäen. Kaikki toiminnallisuus tehdään C# kieltä käyttäen ja tietovarastointi tehdään SQLiteä käyttäen. SQLite on siis ainoa käyttöympäristöön ulkoa tuotu teknologia. WPF:n ja C#:n ollessa itsestäänselviä, SQLite oli harkittu valinta ohjelmiston käyttöluonteen vuoksi. Projektista rajattiin pois verkon yli tapahtuvat tietokantayhteydet, resurssien puutteen takia. Jos ohjelmalla haluaisi joskus olevan kaupallista käyttöä, oli ohjelma sunniteltava resurssit huomioon ottaen. Koska meillä ei olisi retail versiota varten luotettavasti MySQL serveriä, eikä suurien tietokantamoottorien asentaminen tuntunut luontevalta ratkaisulta, päädyimme helppokäyttöiseen SQLiteen, jonka käyttö ei edellytä asennuksia ja joka voidaa kuljettaa projektin asennuksen mukana helposti.
 
