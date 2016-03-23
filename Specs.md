@@ -23,20 +23,10 @@ Arvostelun kannalta "jos jää aikaa".
 |1|	Datan tallennus SQLite tietokantaan|
 |2|	Sisään- ja uloskirjaus|
 |2|	Kaikki varaukset-näkymä|
-|3|	Help-button toggle ja help tooltipit|
-|4|	Back upin luonti ja tallennusdialogi|
-|5|	Muistio-ikkuna|
+|3|	Muistio-ikkuna|
+|4|	Help-button toggle ja help tooltipit|
+|5|	Back upin luonti ja tallennusdialogi|
 |6|	Kielenvaihto|
-*Vaihtoehtoisesti verkkoyhteydellä varsinaiseen tietokantaan, tai .dat / .xml pohjainen tallennus
-Opintojakson teemat toteutettuna
-•	WPF / C#
-
-•	Tietokantayhteydet (SQLite)
-
-•	Datan dynaaminen täyttö UI-elementteihin
-
-•	3-taso-suunnittelu
-
 
 # Teknologiat
 Ohjelmiston ulkoasu suunnitellaan WPF:ää käyttäen. Kaikki toiminnallisuus tehdään C# kieltä käyttäen ja tietovarastointi tehdään SQLiteä käyttäen. SQLite on siis ainoa käyttöympäristöön ulkoa tuotu teknologia. WPF:n ja C#:n ollessa itsestäänselviä, SQLite oli harkittu valinta ohjelmiston käyttöluonteen vuoksi. Projektista rajattiin pois verkon yli tapahtuvat tietokantayhteydet, resurssien puutteen takia. Jos ohjelmalla haluaisi joskus olevan kaupallista käyttöä, oli ohjelma sunniteltava resurssit huomioon ottaen. Koska meillä ei olisi retail versiota varten luotettavasti MySQL serveriä, eikä suurien tietokantamoottorien asentaminen tuntunut luontevalta ratkaisulta, päädyimme helppokäyttöiseen SQLiteen, jonka käyttö ei edellytä asennuksia ja joka voidaa kuljettaa projektin asennuksen mukana helposti.
