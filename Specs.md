@@ -30,10 +30,15 @@ Arvostelun kannalta "jos jää aikaa".
 *Vaihtoehtoisesti verkkoyhteydellä varsinaiseen tietokantaan, tai .dat / .xml pohjainen tallennus
 Opintojakson teemat toteutettuna
 •	WPF / C#
+
 •	Serialisointi (.dat / .xml)
+
 •	Tietokantayhteydet (SQLite)
+
 •	Olioiden käyttö
+
 •	Datan dynaaminen täyttö UI-elementteihin
+
 •	3-taso-suunnittelu
 
 
