@@ -20,7 +20,7 @@ Arvostelun kannalta "jos jää aikaa".
 |1|	Työntekijän lisäys, muokkaus ja poisto|
 |1|	Dynaamisesti luodut työntekijänäkymät tabeina|
 |1|	Tabeissa varauksen lisäys, muokkaus ja poisto|
-|1|	*Tallennus oliona SQLite tietokantaan|
+|1|	Datan tallennus SQLite tietokantaan|
 |2|	Sisään- ja uloskirjaus|
 |2|	Kaikki varaukset-näkymä|
 |3|	Help-button toggle ja help tooltipit|
