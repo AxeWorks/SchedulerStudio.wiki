@@ -46,3 +46,7 @@ Tiedot tallennetaan SQLite-kantaan kolmeen tauluun, jotka sisältävät oleellis
 
 # Kirjastot
 Jotta SQLitea voidaan käyttää WPF:ssä, tarvitaan erillinen kirjasto.
+
+# Loppudokumentaatio
+
+Loppudokumentaatio: [Scheduler Studio Loppudokumentaatio](http://student.labranet.jamk.fi/~H8951/windows-ohjelmointi/Scheduler%20Studio%20loppudokumentaatio.pdf)
